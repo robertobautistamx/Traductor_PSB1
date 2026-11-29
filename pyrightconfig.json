@@ -1,0 +1,10 @@
+{
+    "include": [
+        "traductor"
+    ],
+    "extraPaths": [
+        "traductor",
+        "traductor/Scanner",
+        "traductor/Practica-Validadores Lexicos"
+    ]
+}

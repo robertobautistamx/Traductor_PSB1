@@ -1,0 +1,9 @@
+{
+    "python.analysis.extraPaths": [
+        "traductor",
+        "traductor/Scanner",
+        "traductor/Practica-Validadores Lexicos",
+        "Scanner",
+        "Practica-Validadores Lexicos"
+    ]
+}

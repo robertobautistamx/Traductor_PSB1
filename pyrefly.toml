@@ -1,0 +1,6 @@
+search-path = [
+    "traductor/Practica-Validadores Lexicos",
+    "traductor/Scanner",
+    "Practica-Validadores Lexicos",
+    "Scanner",
+]

@@ -3,6 +3,12 @@ U2 A2: Práctica Extensión de Validadores Léxicos en Token
 Script de pruebas: integra Scanner.py con TokenTypes.py y Token.py
 y verifica los métodos auxiliares de validación de la clase Token.
 """
+
+import os
+import sys
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "Scanner")))
+
 from Scanner import Scanner
 from Token import Token
 from TokenTypes import TokenType

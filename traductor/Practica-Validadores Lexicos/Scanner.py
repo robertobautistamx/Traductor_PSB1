@@ -1,8 +1,12 @@
 from typing import List, Dict, Any, Optional
+import os
+import sys
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "Scanner")))
+
 from TokenTypes import TokenType
 from Token import Token
 from error_handler import ErrorHandler
-
 
 class Scanner:
     def __init__(self, fuente: str, error_handler: Optional[ErrorHandler] = None):
