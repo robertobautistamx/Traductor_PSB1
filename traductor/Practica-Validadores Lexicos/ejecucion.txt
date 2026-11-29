@@ -1,0 +1,161 @@
+=== U2 A2: ANÁLISIS LÉXICO ===
+
+=== TOKENS GENERADOS ===
+
+LÍNEA COL  TIPO            LEXEMA          CATEGORÍA
+----------------------------------------------------------------------
+2     1    ID              lado            Identificador
+2     6    ASIGNACION      =               Asignación
+2     8    NUMERO          100             Número
+2     11   PUNTO_COMA      ;               Delimitador
+3     1    SI              si              Palabra clave
+3     4    ID              lado            Identificador
+3     9    MAYOR_IGUAL     >=              Operador de comparación
+3     12   NUMERO          50              Número
+3     15   AND             y               Operador lógico
+3     17   ID              lado            Identificador
+3     22   DIFERENTE       !=              Operador de comparación
+3     25   NUMERO          0               Número
+3     27   ENTONCES        entonces        Palabra clave
+4     5    SENTENCIA       avanzar         Sentencia Turtle
+4     12   PAREN_IZQ       (               Símbolo de agrupación
+4     13   ID              lado            Identificador
+4     18   MULTIPLICACION  *               Operador aritmético
+4     20   NUMERO          2               Número
+4     22   SUMA            +               Operador aritmético
+4     24   NUMERO          10              Número
+4     26   PAREN_DER       )               Símbolo de agrupación
+5     1    SINO            sino            Palabra clave
+6     5    SENTENCIA       retroceder      Sentencia Turtle
+6     15   PAREN_IZQ       (               Símbolo de agrupación
+6     16   ID              lado            Identificador
+6     21   DIVISION        /               Operador aritmético
+6     23   NUMERO          2               Número
+6     25   RESTA           -               Operador aritmético
+6     27   NUMERO          5               Número
+6     28   PAREN_DER       )               Símbolo de agrupación
+7     1    FIN_SI          fin_si          Palabra clave de cierre
+8     1    MIENTRAS        mientras        Palabra clave
+8     10   ID              lado            Identificador
+8     15   MAYOR           >               Operador de comparación
+8     17   NUMERO          0               Número
+8     19   OR              o               Operador lógico
+8     21   NOT             !               Operador lógico
+8     22   BOOLEANO        verdadero       Booleano
+9     5    SENTENCIA       girar           Sentencia Turtle
+9     11   NUMERO          90              Número
+10    5    ID              lado            Identificador
+10    10   ASIGNACION      =               Asignación
+10    12   ID              lado            Identificador
+10    17   MODULO          %               Operador aritmético
+10    19   NUMERO          7               Número
+11    1    FIN_MIENTRAS    fin_mientras    Palabra clave de cierre
+12    1    PARA            para            Palabra clave
+12    6    ID              i               Identificador
+12    8    ASIGNACION      =               Asignación
+12    10   NUMERO          1               Número
+12    12   DOSPUNTOS       :               Delimitador
+12    14   NUMERO          4               Número
+13    5    ID              puntos          Identificador
+13    12   ASIGNACION      =               Asignación
+13    14   CORCHETE_IZQ    [               Símbolo de agrupación
+13    15   NUMERO          1.5             Número
+13    18   COMA            ,               Delimitador
+13    20   NUMERO          2               Número
+13    21   COMA            ,               Delimitador
+13    23   NUMERO          3               Número
+13    24   CORCHETE_DER    ]               Símbolo de agrupación
+14    5    SENTENCIA       escribir        Sentencia Turtle
+14    14   LLAVE_IZQ       {               Símbolo de agrupación
+14    16   CADENA          hola            Cadena
+14    23   LLAVE_DER       }               Símbolo de agrupación
+15    1    FIN_PARA        fin_para        Palabra clave de cierre
+16    1    REPETIR         repetir         Palabra clave
+16    9    NUMERO          3               Número
+17    5    SI              si              Palabra clave
+17    8    ID              lado            Identificador
+17    13   MENOR_IGUAL     <=              Operador de comparación
+17    16   NUMERO          10              Número
+17    19   ENTONCES        entonces        Palabra clave
+17    28   SENTENCIA       derecha         Sentencia Turtle
+17    36   NUMERO          45              Número
+17    39   FIN_SI          fin_si          Palabra clave de cierre
+18    1    FIN_REPETIR     fin_repetir     Palabra clave de cierre
+19    1    ID              a               Identificador
+19    3    IGUAL           ==              Operador de comparación
+19    6    ID              b               Identificador
+19    7    PUNTO_COMA      ;               Delimitador
+19    9    ID              c               Identificador
+19    11   MENOR           <               Operador de comparación
+19    13   ID              d               Identificador
+19    14   PUNTO           .               Delimitador
+
+Resumen: 0 error(es), 0 advertencia(s).
+
+=== PRUEBAS DE VALIDADORES ===
+
+[Operadores aritméticos]
+  OK   '+'             -> SUMA           is_arithmetic_operator() / is_suma()
+  OK   '-'             -> RESTA          is_arithmetic_operator() / is_resta()
+  OK   '*'             -> MULTIPLICACION is_arithmetic_operator() / is_multiplicacion()
+  OK   '/'             -> DIVISION       is_arithmetic_operator() / is_division()
+  OK   '%'             -> MODULO         is_arithmetic_operator() / is_modulo()
+
+[Operadores de comparación]
+  OK   '=='            -> IGUAL          is_comparison_operator() / is_igual()
+  OK   '!='            -> DIFERENTE      is_comparison_operator() / is_diferente()
+  OK   '<'             -> MENOR          is_comparison_operator() / is_menor()
+  OK   '>'             -> MAYOR          is_comparison_operator() / is_mayor()
+  OK   '<='            -> MENOR_IGUAL    is_comparison_operator() / is_menor_igual()
+  OK   '>='            -> MAYOR_IGUAL    is_comparison_operator() / is_mayor_igual()
+
+[Operadores lógicos]
+  OK   'y'             -> AND            is_logical_operator() / is_and()
+  OK   'o'             -> OR             is_logical_operator() / is_or()
+  OK   '!'             -> NOT            is_logical_operator() / is_not()
+
+[Símbolos de agrupación]
+  OK   '('             -> PAREN_IZQ      is_grouping() / is_paren_izq()
+  OK   ')'             -> PAREN_DER      is_grouping() / is_paren_der()
+  OK   '{'             -> LLAVE_IZQ      is_grouping() / is_llave_izq()
+  OK   '}'             -> LLAVE_DER      is_grouping() / is_llave_der()
+  OK   '['             -> CORCHETE_IZQ   is_grouping() / is_corchete_izq()
+  OK   ']'             -> CORCHETE_DER   is_grouping() / is_corchete_der()
+
+[Delimitadores]
+  OK   ','             -> COMA           is_delimiter() / is_coma()
+  OK   '.'             -> PUNTO          is_delimiter() / is_punto()
+  OK   ';'             -> PUNTO_COMA     is_delimiter() / is_punto_coma()
+  OK   ':'             -> DOSPUNTOS      is_delimiter() / is_dospuntos()
+
+[Palabras clave de cierre]
+  OK   'fin_si'        -> FIN_SI         is_closing_keyword() / is_end_if()
+  OK   'fin_mientras'  -> FIN_MIENTRAS   is_closing_keyword() / is_end_while()
+  OK   'fin_para'      -> FIN_PARA       is_closing_keyword() / is_end_for()
+  OK   'fin_repetir'   -> FIN_REPETIR    is_closing_keyword() / is_end_repeat()
+
+[Registro de palabras de cierre en Scanner.keywords]
+  OK   'fin_si' -> FIN_SI
+  OK   'fin_mientras' -> FIN_MIENTRAS
+  OK   'fin_para' -> FIN_PARA
+  OK   'fin_repetir' -> FIN_REPETIR
+
+[Casos negativos]
+  OK   '=' NO es is_arithmetic_operator()
+  OK   'si' NO es is_closing_keyword()
+  OK   'fin_si' NO es is_operator()
+  OK   '(' NO es is_delimiter()
+
+Resultado de pruebas: 36/36 aprobadas
+
+=== PRUEBA DE ERROR LÉXICO ===
+
+=== ERRORES ===
+[Léxico] Error L001: Carácter no reconocido: '@' (Línea 1, Columna 12)
+avanzar 10 @ 5
+           ^
+
+Resumen: 1 error(es), 0 advertencia(s).
+
+Análisis léxico completado sin errores. Todos los validadores funcionan.
+PS C:\Users\Usuario\Documents\Programacion Sistemas de base 1> 
