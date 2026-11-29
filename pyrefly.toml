@@ -1,6 +1,8 @@
 search-path = [
+    "traductor/Practica-Gestion de errores",
     "traductor/Practica-Validadores Lexicos",
     "traductor/Scanner",
+    "Practica-Gestion de errores",
     "Practica-Validadores Lexicos",
     "Scanner",
 ]

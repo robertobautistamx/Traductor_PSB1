@@ -1,4 +1,5 @@
 search-path = [
+    "Practica-Gestion de errores",
     "Practica-Validadores Lexicos",
     "Scanner",
 ]

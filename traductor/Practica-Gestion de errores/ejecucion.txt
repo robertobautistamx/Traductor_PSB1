@@ -1,0 +1,37 @@
+PS C:\Users\Usuario\Documents\Programacion Sistemas de base 1> & "C:/Program Files/Python313/python.exe" "c:/Users/Usuario/Documents/Programacion Sistemas de base 1/traductor/Practica-Gestion de errores/main.py"
+--- INICIANDO ANÁLISIS LÉXICO ---
+
+=== TOKENS GENERADOS ===
+Token(TokenType.SENTENCIA, 'avanzar', linea=1,col = 1)
+Token(TokenType.NUMERO, 100, linea=1,col = 9)
+Token(TokenType.NUEVA_LINEA, '\n', linea=1,col = 12)
+Token(TokenType.SENTENCIA, 'girar', linea=2,col = 1)
+Token(TokenType.NUMERO, 90, linea=2,col = 7)
+Token(TokenType.NUEVA_LINEA, '\n', linea=2,col = 9)
+Token(TokenType.SI, 'si', linea=3,col = 1)
+Token(TokenType.BOOLEANO, 'verdadero', linea=3,col = 4)
+Token(TokenType.ENTONCES, 'entonces', linea=3,col = 14)
+Token(TokenType.NUEVA_LINEA, '\n', linea=3,col = 22)
+Token(TokenType.SENTENCIA, 'rotulo', linea=4,col = 2)
+Token(TokenType.CADENA, 'Hola Mundo', linea=4,col = 9)
+Token(TokenType.NUEVA_LINEA, '\n', linea=4,col = 23)
+Token(TokenType.FIN_SI, 'fin_si', linea=5,col = 1)
+Token(TokenType.NUEVA_LINEA, '\n', linea=5,col = 7)
+Token(TokenType.SENTENCIA, 'escribir', linea=6,col = 1)
+Token(TokenType.EOF, '', linea=6,col = 28)
+
+=== ERRORES ===
+[Léxico] Error L001: Carácter no reconocido: '@' (Línea 4, Columna 22)
+        rotulo "Hola Mundo" @
+                            ^
+[Léxico] Error L002: Cadena de texto sin cerrar (falta comilla de cierre) (Línea 6, Columna 10)
+  escribir "cadena sin cerrar
+           ^
+
+Resumen: 2 error(es), 0 advertencia(s).
+
+⚠️  El análisis léxico encontró errores. La ejecución posterior se ha detenido.
+PS C:\Users\Usuario\Documents\Programacion Sistemas de base 1>
+
+
+Nota: Los archivos se van a organizar en sus carpetas correspondientes despues de la evaluacion.

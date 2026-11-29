@@ -1,7 +1,7 @@
 from Scanner import Scanner
 from error_handler import ErrorHandler
 from error_reporter import ErrorReporter
-from tabulate import tabulate
+
 def main():
     code = '''
 avanzar 100

@@ -12,7 +12,7 @@ class ErrorReporter:
             prefix_chars = context_line[:max(0, error.columna - 1)]
             pointer_prefix = "".join('\t' if ch == '\t' else ' ' for ch in prefix_chars)
             pointer = pointer_prefix + '^'
-            return f"{error}\n{context_line}\n{pointer}"
+            return f"{error}\n  {context_line}\n  {pointer}"
         return str(error)
 
     @staticmethod
@@ -24,14 +24,14 @@ class ErrorReporter:
                 if source_code:
                     print(ErrorReporter.format_error_with_context(error, source_code))
                 else:
-                    print(f" X {error}")
+                    print(f"  ❌ {error}")
         if warnings and show_warnings:
             print("\n=== ADVERTENCIAS ===")
             for warning in warnings:
                 if source_code:
                     print(ErrorReporter.format_error_with_context(warning, source_code))
                 else:
-                    print(f" {warning}")
+                    print(f"  ⚠️  {warning}")
         print(f"\nResumen: {len(errores)} error(es), {len(warnings)} advertencia(s).")
 
     @staticmethod

@@ -4,7 +4,8 @@
     ],
     "extraPaths": [
         ".",
-        "Scanner",
-        "Practica-Validadores Lexicos"
+        "Practica-Gestion de errores",
+        "Practica-Validadores Lexicos",
+        "Scanner"
     ]
 }
